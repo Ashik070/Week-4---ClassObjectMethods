@@ -1,0 +1,14 @@
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\CLassObjectMethods.exe
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\CLassObjectMethods.deps.json
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\CLassObjectMethods.runtimeconfig.json
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\CLassObjectMethods.dll
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\CLassObjectMethods.pdb
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.AssemblyInfoInputs.cache
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.AssemblyInfo.cs
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.csproj.CoreCompileInputs.cache
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.dll
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\refint\CLassObjectMethods.dll
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.pdb
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\CLassObjectMethods.genruntimeconfig.cache
+C:\Users\PREDATOR\OneDrive\Desktop\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ref\CLassObjectMethods.dll
